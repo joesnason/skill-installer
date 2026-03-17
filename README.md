@@ -27,7 +27,7 @@ Where do you want to install skill-installer?
 Enter choice [1 or 2]:
 ```
 
-The skill will be copied to `~/.claude/commands/` or `~/.gemini/commands/` depending on your choice.
+The skill will be copied to `~/.claude/skills/` or `~/.gemini/skills/` depending on your choice.
 
 ### 3. Restart your AI assistant CLI
 

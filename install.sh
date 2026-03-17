@@ -22,7 +22,7 @@ case "$choice" in
     ;;
 esac
 
-COMMANDS_DIR="$BASE_DIR/commands"
+COMMANDS_DIR="$BASE_DIR/skills"
 echo ""
 echo "Installing skill-installer to $COMMANDS_DIR..."
 
