@@ -1,12 +1,12 @@
 ---
 name: skill-installer
-description: Install, remove, and list Claude Code skills from a local path or GitHub repository. Trigger this skill whenever the user wants to install a skill, add a skill from GitHub, remove a skill, or list installed skills. Usage: /skill-installer [path] or /skill-installer [repo url] or /skill-install [repo url]. Always use this skill when the user mentions installing, adding, removing, or listing skills — even if they phrase it casually like "add this skill" or "install from GitHub".
+description: Install, remove, and list Claude Code/Gemini CLI skills from a local path or GitHub repository. Trigger this skill whenever the user wants to install a skill, add a skill from GitHub, remove a skill, or list installed skills. Usage: /skill-installer [path] or /skill-installer [repo url] or /skill-install [repo url]. Always use this skill when the user mentions installing, adding, removing, or listing skills — even if they phrase it casually like "add this skill" or "install from GitHub".
 allowed-tools: Bash
 ---
 
 # Skill Installer
 
-Install, remove, and list Claude Code skills from local paths or GitHub repositories.
+Install, remove, and list Claude Code/Gemini CLI skills from local paths or GitHub repositories.
 
 ## Commands
 
